@@ -1,0 +1,9 @@
+#profile-title: SecureVPN | Истекает: 31.12.2026
+#profile-update-interval: 12
+#remarks: Наш бот: @SecureDaVpnBot
+#total: 0
+#expire: 2026-12-31
+
+vless://c05e4668-fa04-451e-98c4-4cee35b50513@nde.adrtun.ru:443?type=tcp&security=reality&fp=qq&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32&sni=abalak.su&expire=2026-12-31#🇩🇪 Германия
+vless://c05e4668-fa04-451e-98c4-4cee35b50513@pin.adrtun.ru:443?type=tcp&security=reality&fp=qq&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32&sni=g-u.su&expire=2026-12-31#🇷🇺 Россия
+vless://3fdb6696-0d52-42d4-a8cc-8930f571894f@193.41.68.133:443?type=ws&encryption=none&path=%2F&expire=2026-12-31#🇫🇮 Финляндия
